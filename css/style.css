@@ -1056,6 +1056,15 @@ img.card-thumb {
   height: 44px;
 }
 
+.timeline-logo--csu {
+  /* Small optical adjustment alongside the SJTU crests. */
+  transform: translateX(2px);
+}
+
+.timeline--education .timeline-date {
+  font-variant-numeric: tabular-nums;
+}
+
 .timeline-content {
   flex: 1;
   font-size: 0.93rem;
@@ -1306,6 +1315,10 @@ img.card-thumb,
   .timeline-date {
     width: auto;
     text-align: left;
+  }
+
+  .timeline--education .timeline-date {
+    flex: 0 0 96px;
   }
 
   .timeline-logo {
