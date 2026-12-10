@@ -1057,7 +1057,6 @@ img.card-thumb {
 }
 
 .timeline-logo--csu {
-  /* Small optical adjustment alongside the SJTU crests. */
   transform: translateX(2px);
 }
 
